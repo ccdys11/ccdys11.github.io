@@ -4,7 +4,6 @@ import IntroSequence from './intro-sequence';
 import ScrollDirectionCue from './scroll-direction-cue';
 
 const works = [
-  { image: 14, category: 'HOME APPLIANCE', title: 'Hisense Retro Series', tone: 'light wide landscape' },
   { image: 1, category: 'PRODUCT DESIGN', title: 'Portable Bottle', tone: 'light' },
   { image: 2, category: 'CMF & COLLECTION', title: 'Bottle Family', tone: 'wide' },
   { image: 3, category: 'PRODUCT DETAIL', title: 'Dual Form', tone: 'light' },
@@ -18,6 +17,7 @@ const works = [
   { image: 11, category: 'MEDICAL DESIGN', title: 'Lab Platform', tone: 'wide' },
   { image: 12, category: 'CONSUMER PRODUCT', title: 'Oral Care', tone: 'light wide' },
   { image: 13, category: 'VISUAL DIRECTION', title: 'Pineapple Campaign', tone: 'wide' },
+  { image: 14, category: 'HOME APPLIANCE', title: 'Hisense Mint Retro Series', tone: 'light wide landscape' },
 ];
 
 export default function Home() {
