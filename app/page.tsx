@@ -12,6 +12,7 @@ const works = [
   { image: 6, category: 'HOME APPLIANCE', title: 'Air System 01', tone: 'light' },
   { image: 7, category: 'HOME APPLIANCE', title: 'Air System 02', tone: 'light' },
   { image: 10, category: 'PRODUCT FAMILY', title: 'Climate Collection', tone: 'light wide' },
+  { image: 15, category: 'AUDIO EQUIPMENT', title: 'Hisense WeBoom Speaker Series', tone: 'dark wide landscape' },
   { image: 9, category: 'CLIMATE SYSTEM', title: 'Vertical Air Unit', tone: 'light' },
   { image: 8, category: 'ENGINEERING VISUAL', title: 'Core Technology', tone: 'light' },
   { image: 11, category: 'MEDICAL DESIGN', title: 'Lab Platform', tone: 'wide' },
