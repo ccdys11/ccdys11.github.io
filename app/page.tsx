@@ -4,7 +4,7 @@ import IntroSequence from './intro-sequence';
 import ScrollDirectionCue from './scroll-direction-cue';
 
 const works = [
-  { image: 1, category: 'PRODUCT DESIGN', title: 'Portable Bottle', tone: 'light' },
+  { image: 1, category: 'PRODUCT DESIGN', title: 'Portable Bottle', tone: 'light wide landscape' },
   { image: 2, category: 'CMF & COLLECTION', title: 'Bottle Family', tone: 'wide' },
   { image: 3, category: 'PRODUCT DETAIL', title: 'Dual Form', tone: 'light' },
   { image: 4, category: 'INDUSTRIAL DESIGN', title: 'Intelligent System', tone: 'dark wide' },
