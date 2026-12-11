@@ -4,6 +4,7 @@ import IntroSequence from './intro-sequence';
 import ScrollDirectionCue from './scroll-direction-cue';
 
 const works = [
+  { image: 14, category: 'HOME APPLIANCE', title: 'Hisense Retro Series', tone: 'light wide landscape' },
   { image: 1, category: 'PRODUCT DESIGN', title: 'Portable Bottle', tone: 'light' },
   { image: 2, category: 'CMF & COLLECTION', title: 'Bottle Family', tone: 'wide' },
   { image: 3, category: 'PRODUCT DETAIL', title: 'Dual Form', tone: 'light' },
@@ -50,7 +51,7 @@ export default function Home() {
           {works.map((work) => (
             <article className={`work-card ${work.tone}`} key={work.image}>
               <div className="work-image">
-                <Image src={`/assets/work-${work.image}.jpg`} alt={`${work.title} — ${work.category}`} fill sizes="(max-width: 760px) 100vw, 50vw" />
+                <Image src={`/assets/work-${work.image}.jpg`} alt={`${work.title} — ${work.category}`} fill sizes={work.tone.includes('wide') ? '100vw' : '(max-width: 760px) 100vw, 50vw'} />
                 <span className="card-arrow" aria-hidden="true"><i className="site-arrow site-arrow-diagonal" /></span>
               </div>
               <div className="work-caption"><p>{work.category}</p><h3>{work.title}</h3><span>SELECTED WORK / 2026</span></div>

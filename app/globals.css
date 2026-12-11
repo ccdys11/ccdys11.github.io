@@ -78,6 +78,7 @@ main > section,main > footer { position:relative; z-index:1; }
 .work-card.wide { grid-column:span 2; }
 .work-image { position:relative; aspect-ratio:16/10; overflow:hidden; border-radius:34px; background:#ddd; }
 .work-card.wide .work-image { aspect-ratio:16/8.5; }
+.work-card.wide.landscape .work-image { aspect-ratio:16/9; }
 .work-image img { object-fit:cover; transition:transform .7s cubic-bezier(.2,.75,.2,1),filter .35s ease; }
 .work-card:hover .work-image img { transform:scale(1.025); }
 .card-arrow { position:absolute; right:18px; bottom:18px; width:54px; height:54px; display:grid; place-items:center; border-radius:50%; background:white; color:black; transition:.25s ease; }
